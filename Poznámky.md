@@ -29,3 +29,6 @@ Každé doporučení - ano, ne - možnost změny algoritmu, z toho vyhodnocení
 3. Algoritmy
 4. UI
 5. Vyhodnocení
+
+- Content-based recommending na základě viděných receptů (seen), bereme v potaz společné ingredience
+- Pokud zbyde čas, uděláme provážení na základě času přípravy
