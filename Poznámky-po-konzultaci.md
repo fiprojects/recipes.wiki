@@ -11,3 +11,4 @@ Do prezentace:
 Evaluace:
 * Ručně
 * A-B testování, pokud možno
+* Použití filtru pro porovnání
