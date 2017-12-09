@@ -1,0 +1,8 @@
+[[https://github.com/pv254/recipes/blob/04529e6ed958fbe228420e1bb29edbaa67ff5a82/Graphs_Pictures/NumberOfSpecificRatings.png|alt=numberOfSpecificRatings]]
+* X-rating
+* Y-number of recipes with that rating
+
+
+[[https://github.com/pv254/recipes/blob/04529e6ed958fbe228420e1bb29edbaa67ff5a82/Graphs_Pictures/UsedRatings.png|alt=usedRatings]]
+* X- number of different ratings (after rounding to 1 decimal place)
+* Y- values of ratings
