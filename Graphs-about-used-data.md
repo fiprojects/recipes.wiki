@@ -1,0 +1,1 @@
+[[https://github.com/pv254/recipes/blob/04529e6ed958fbe228420e1bb29edbaa67ff5a82/Graphs_Pictures/NumberOfSpecificRatings.png]]
