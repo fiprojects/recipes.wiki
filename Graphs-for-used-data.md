@@ -7,4 +7,4 @@
 * X- number of different ratings (after rounding to 1 decimal place)
 * Y- values of ratings
 
-[[https://github.com/pv254/recipes/blob/04529e6ed958fbe228420e1bb29edbaa67ff5a82/Graphs_Pictures/UsedRatings.png|alt=ingrediencesImp1]]
+[[https://github.com/pv254/recipes/blob/3019af8089f534e251f47b3e9c7aa692030b5835/Graphs_Pictures/IngrediencesWithImportance1.png|alt=ingrediencesImp1]]
