@@ -11,5 +11,5 @@
 * Most frequent ingrediences with importance 1 used in recipes
 
 
-[[https://github.com/pv254/recipes/blob/3019af8089f534e251f47b3e9c7aa692030b5835/Graphs_Pictures/IngrediencesWithImportance1.png|alt=ingrediencesImp1]]
+[[https://github.com/pv254/recipes/blob/91604b669944857b5a33e94271da57e67eba136b/Graphs_Pictures/IngrediencesWithImportance1.png|alt=ingrediencesImp2And3]]
 * Most frequent ingrediences with importance 2 or 3 used in recipes
