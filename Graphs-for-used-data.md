@@ -8,3 +8,4 @@
 * Y- values of ratings
 
 [[https://github.com/pv254/recipes/blob/3019af8089f534e251f47b3e9c7aa692030b5835/Graphs_Pictures/IngrediencesWithImportance1.png|alt=ingrediencesImp1]]
+*Most frequent ingrediences with importance 1 used in recipes
