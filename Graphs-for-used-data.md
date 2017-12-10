@@ -9,3 +9,7 @@
 
 [[https://github.com/pv254/recipes/blob/3019af8089f534e251f47b3e9c7aa692030b5835/Graphs_Pictures/IngrediencesWithImportance1.png|alt=ingrediencesImp1]]
 * Most frequent ingrediences with importance 1 used in recipes
+
+
+[[https://github.com/pv254/recipes/blob/3019af8089f534e251f47b3e9c7aa692030b5835/Graphs_Pictures/IngrediencesWithImportance1.png|alt=ingrediencesImp1]]
+* Most frequent ingrediences with importance 2 or 3 used in recipes
