@@ -13,3 +13,16 @@
 
 [[https://github.com/pv254/recipes/blob/423b474d87e20ea37527793c6d337b6808eb7815/Graphs_Pictures/IngrediencesWithBiggerImportance_other.png|alt=ingrediencesImp2And3]]
 * Most frequent ingrediences with importance 2 or 3 used in recipes
+
+[[https://github.com/pv254/recipes/blob/bf32339ba9e9e9f9ce8273a3986a667392587b4e/Graphs_Pictures/CookAndPreparationTimes.png|alt=cookAndPreparationTimes]]
+* X- cooking + preparation in minutes
+* Y- number of recipes
+
+[[https://github.com/pv254/recipes/blob/bf32339ba9e9e9f9ce8273a3986a667392587b4e/Graphs_Pictures/PreparationTimes.png|alt=preparationTimes]]
+* X- preparation in minutes
+* Y- number of recipes
+
+[[https://github.com/pv254/recipes/blob/bf32339ba9e9e9f9ce8273a3986a667392587b4e/Graphs_Pictures/CookingTimes.png|alt=cookTimes]]
+* X- cooking in minutes
+* Y- number of recipes
+
