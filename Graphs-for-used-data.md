@@ -30,3 +30,5 @@
 * X- Terms
 * Y- Number of recipes
 
+[[https://github.com/pv254/recipes/blob/e7e453c5cd78c3f9c87db6c7b11d384c2f48a6ec/Graphs_Pictures/NumberOfTermsWithSpecificAppearance.png|alt=numberOfTermsWithSpecificAppearance]]
+
