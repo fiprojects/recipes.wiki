@@ -26,3 +26,7 @@
 * X- cooking in minutes
 * Y- number of recipes
 
+[[https://github.com/pv254/recipes/blob/daacc85a8a0f16817a61086ade27448753f02256/Graphs_Pictures/MostFrequentWords.png|alt=mostFrequentWods]]
+* X- terms
+* Y- number of recipes
+
